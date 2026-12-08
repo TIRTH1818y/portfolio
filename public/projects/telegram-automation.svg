@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <rect width="1200" height="720" fill="#08080A"/>
+  <defs>
+    <radialGradient id="tgGlow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#18D7E5" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#8065FF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#08080A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#tgGlow)"/>
+  <g stroke="#ffffff" stroke-opacity="0.05">
+    <path d="M0 120H1200M0 240H1200M0 360H1200M0 480H1200M0 600H1200"/>
+    <path d="M200 0V720M400 0V720M600 0V720M800 0V720M1000 0V720"/>
+  </g>
+  <!-- Pipeline Connections -->
+  <path d="M300 350 C400 350, 420 240, 520 240" stroke="#18D7E5" stroke-width="3" stroke-dasharray="8 6"/>
+  <path d="M300 350 C400 350, 420 460, 520 460" stroke="#8065FF" stroke-width="3" stroke-dasharray="8 6"/>
+  <path d="M720 240 C800 240, 820 350, 900 350" stroke="#00C994" stroke-width="3"/>
+  <path d="M720 460 C800 460, 820 350, 900 350" stroke="#F4C542" stroke-width="3"/>
+  <!-- Node 1: Telegram Bot -->
+  <rect x="90" y="260" width="210" height="180" rx="22" fill="#15151A" stroke="#18D7E5" stroke-opacity="0.6" stroke-width="2"/>
+  <circle cx="136" cy="310" r="20" fill="#168BFF" fill-opacity="0.2" stroke="#18D7E5"/>
+  <path d="M128 310 L144 302 L140 318 L135 313 Z" fill="#18D7E5"/>
+  <text x="168" y="308" fill="#F5F5F7" font-family="monospace" font-size="14" font-weight="700">TELEGRAM BOT</text>
+  <text x="168" y="326" fill="#9999A5" font-family="monospace" font-size="11">Webhook Trigger</text>
+  <rect x="112" y="352" width="166" height="28" rx="8" fill="#08080A" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="124" y="370" fill="#18D7E5" font-family="monospace" font-size="11">/summarize yt.be/...</text>
+  <rect x="112" y="390" width="120" height="24" rx="8" fill="#00C994" fill-opacity="0.18"/>
+  <text x="124" y="406" fill="#00C994" font-family="monospace" font-size="10">200 OK DISPATCHED</text>
+  <!-- Node 2: YouTube Audio Extractor -->
+  <rect x="520" y="165" width="200" height="150" rx="20" fill="#15151A" stroke="#FF4D4D" stroke-opacity="0.55" stroke-width="2"/>
+  <rect x="542" y="190" width="44" height="30" rx="8" fill="#FF4D4D" fill-opacity="0.2" stroke="#FF4D4D"/>
+  <polygon points="559,198 559,212 572,205" fill="#FF4D4D"/>
+  <text x="598" y="204" fill="#F5F5F7" font-family="monospace" font-size="13" font-weight="700">YT EXTRACT</text>
+  <text x="598" y="220" fill="#9999A5" font-family="monospace" font-size="10">Python + Audio</text>
+  <rect x="542" y="240" width="156" height="50" rx="10" fill="#08080A"/>
+  <rect x="556" y="268" width="10" height="14" rx="2" fill="#18D7E5"/>
+  <rect x="574" y="256" width="10" height="26" rx="2" fill="#8065FF"/>
+  <rect x="592" y="262" width="10" height="20" rx="2" fill="#18D7E5"/>
+  <rect x="610" y="250" width="10" height="32" rx="2" fill="#00C994"/>
+  <rect x="628" y="260" width="10" height="22" rx="2" fill="#8065FF"/>
+  <rect x="646" y="254" width="10" height="28" rx="2" fill="#18D7E5"/>
+  <!-- Node 3: n8n + Gemini AI -->
+  <rect x="520" y="385" width="200" height="150" rx="20" fill="#15151A" stroke="#8065FF" stroke-opacity="0.6" stroke-width="2"/>
+  <text x="544" y="420" fill="#8065FF" font-family="monospace" font-size="12" font-weight="700">n8n WORKFLOW NODE</text>
+  <text x="544" y="442" fill="#F5F5F7" font-family="sans-serif" font-size="16" font-weight="800">Gemini LLM Summary</text>
+  <rect x="544" y="462" width="152" height="10" rx="5" fill="#8065FF" fill-opacity="0.35"/>
+  <rect x="544" y="482" width="124" height="10" rx="5" fill="#18D7E5" fill-opacity="0.35"/>
+  <rect x="544" y="502" width="138" height="10" rx="5" fill="#00C994" fill-opacity="0.35"/>
+  <!-- Node 4: Structured Output -->
+  <rect x="900" y="245" width="220" height="210" rx="22" fill="#15151A" stroke="#00C994" stroke-opacity="0.6" stroke-width="2"/>
+  <text x="924" y="282" fill="#00C994" font-family="monospace" font-size="12" font-weight="700">TELEGRAM RESPONSE</text>
+  <rect x="924" y="302" width="172" height="128" rx="14" fill="#08080A" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="940" y="328" fill="#F5F5F7" font-family="monospace" font-size="11" font-weight="700">KEY TAKEAWAYS:</text>
+  <circle cx="944" cy="350" r="3" fill="#00C994"/><rect x="956" y="346" width="120" height="7" rx="3" fill="#9999A5" fill-opacity="0.6"/>
+  <circle cx="944" cy="372" r="3" fill="#18D7E5"/><rect x="956" y="368" width="108" height="7" rx="3" fill="#9999A5" fill-opacity="0.6"/>
+  <circle cx="944" cy="394" r="3" fill="#8065FF"/><rect x="956" y="390" width="126" height="7" rx="3" fill="#9999A5" fill-opacity="0.6"/>
+  <text x="940" y="418" fill="#00C994" font-family="monospace" font-size="10">STATUS: DELIVERED</text>
+  <text x="90" y="655" fill="#9999A5" font-family="monospace" font-size="12">ILLUSTRATIVE ARCHITECTURE DIAGRAM // TELEGRAM + n8n + PYTHON + GEMINI</text>
+</svg>

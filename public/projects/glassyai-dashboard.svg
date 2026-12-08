@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <rect width="1200" height="720" fill="#08080A"/>
+  <defs>
+    <radialGradient id="gaGlow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#18D7E5" stop-opacity="0.25"/>
+      <stop offset="60%" stop-color="#8065FF" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#08080A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#gaGlow)"/>
+  <rect x="85" y="75" width="1030" height="570" rx="28" fill="#15151A" stroke="#18D7E5" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="130" y="135" fill="#18D7E5" font-family="monospace" font-size="13" font-weight="700">GLASSYAI DASHBOARD // CHROMIUM NEW-TAB EXTENSION</text>
+  <!-- Search + Jarvis AI -->
+  <rect x="250" y="185" width="700" height="74" rx="37" fill="#08080A" stroke="#8065FF" stroke-opacity="0.7" stroke-width="2"/>
+  <text x="295" y="229" fill="#F5F5F7" font-family="sans-serif" font-size="18" font-weight="600">Ask Jarvis AI (ChatGPT • Gemini • Claude) or Speak...</text>
+  <circle cx="905" cy="222" r="20" fill="#8065FF" fill-opacity="0.25" stroke="#8065FF"/>
+  <!-- Widgets -->
+  <rect x="130" y="305" width="290" height="270" rx="22" fill="#08080A" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="160" y="348" fill="#F4C542" font-family="monospace" font-size="12" font-weight="700">LIVE WEATHER</text>
+  <text x="160" y="405" fill="#F5F5F7" font-family="sans-serif" font-size="44" font-weight="900">28°C</text>
+  <text x="160" y="445" fill="#9999A5" font-family="monospace" font-size="12">Open-Meteo Dynamic Overlay</text>
+  <rect x="455" y="305" width="290" height="270" rx="22" fill="#08080A" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="485" y="348" fill="#00C994" font-family="monospace" font-size="12" font-weight="700">POMODORO &amp; ZEN</text>
+  <text x="485" y="405" fill="#F5F5F7" font-family="monospace" font-size="40" font-weight="900">25:00</text>
+  <text x="485" y="445" fill="#9999A5" font-family="monospace" font-size="12">Rain • Fire • Coffee Audio</text>
+  <rect x="780" y="305" width="290" height="270" rx="22" fill="#08080A" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="810" y="348" fill="#8065FF" font-family="monospace" font-size="12" font-weight="700">DEV SIDEBAR TOOLS</text>
+  <text x="810" y="395" fill="#F5F5F7" font-family="monospace" font-size="15">• JSON Formatter</text>
+  <text x="810" y="425" fill="#F5F5F7" font-family="monospace" font-size="15">• Base64 Encoder</text>
+  <text x="810" y="455" fill="#F5F5F7" font-family="monospace" font-size="15">• IndexedDB 4K Media</text>
+</svg>

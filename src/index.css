@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800;900&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Playfair Display', Georgia, serif;
+    --font-heading: 'Syne', 'Plus Jakarta Sans', sans-serif;
+    --font-sans: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+
+    /* Configurable CMS Theme Defaults */
+    --color-primary: 99, 102, 241; /* #6366f1 Indigo */
+    --color-accent: 14, 165, 233; /* #0ea5e9 Cyan */
+    --color-bg: 10, 10, 14;
+    --color-card: 18, 18, 22;
+    --color-text: 243, 244, 246;
+    --color-muted: 156, 163, 175;
+    --color-border: 255, 255, 255;
+    --border-opacity: 0.1;
+    --radius-val: 1.5rem;
+  }
+
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: rgb(var(--color-bg));
+    color: rgb(var(--color-text));
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  h1, h2, h3, .font-heading {
+    font-family: var(--font-heading);
+  }
+
+  .font-serif-display {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Shopify Design 3D Canvas Utilities */
+.perspective-container {
+  perspective: 1200px;
+  perspective-origin: 50% 20%;
+}
+
+@media (min-width: 1024px) {
+  .transform-3d-card {
+    transform: rotateX(10deg) rotateY(-4deg) rotateZ(1deg) translateZ(0);
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .transform-3d-card:hover {
+    transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg) scale(1.02) translateZ(24px);
+  }
+}
+
+/* Custom Utilities */
+.glass-panel {
+  background: rgba(var(--color-card), 0.78);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(var(--color-border), 0.1);
+}
+
+.glass-card {
+  background: rgba(var(--color-card), 0.68);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(var(--color-border), 0.08);
+  border-radius: var(--radius-val);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card:hover {
+  background: rgba(var(--color-card), 0.9);
+  border-color: rgba(var(--color-primary), 0.45);
+  box-shadow: 0 20px 50px -10px rgba(0, 0, 0, 0.6), 0 0 25px -5px rgba(var(--color-primary), 0.25);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #ffffff 0%, rgba(255, 255, 255, 0.75) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-accent {
+  background: linear-gradient(135deg, rgb(var(--color-primary)) 0%, rgb(var(--color-accent)) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-gradient-accent {
+  background: linear-gradient(135deg, rgb(var(--color-primary)) 0%, rgb(var(--color-accent)) 100%);
+}
+
+.badge-glow {
+  box-shadow: 0 0 20px -3px rgba(var(--color-primary), 0.6);
+}
+
+/* Ticker Marquee Animation */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 25s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0d0d10;
+}
+::-webkit-scrollbar-thumb {
+  background: #262630;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--color-primary));
+}

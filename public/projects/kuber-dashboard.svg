@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <rect width="1200" height="720" fill="#08080A"/>
+  <defs>
+    <radialGradient id="kbGlow" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#00C994" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#8065FF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#08080A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#kbGlow)"/>
+  <rect x="80" y="70" width="1040" height="580" rx="28" fill="#15151A" stroke="#00C994" stroke-opacity="0.4" stroke-width="2"/>
+  <text x="120" y="128" fill="#00C994" font-family="monospace" font-size="13" font-weight="700">KUBER // ENTERPRISE BUSINESS MANAGEMENT SUITE</text>
+  <text x="120" y="168" fill="#F5F5F7" font-family="sans-serif" font-size="32" font-weight="900">INVENTORY, INVOICING &amp; EXPORTS</text>
+  <!-- Chart Bars -->
+  <rect x="120" y="210" width="560" height="280" rx="20" fill="#08080A" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="150" y="248" fill="#9999A5" font-family="monospace" font-size="12">SALES &amp; STOCK ANALYTICS</text>
+  <rect x="160" y="390" width="44" height="70" rx="8" fill="#8065FF" fill-opacity="0.6"/>
+  <rect x="230" y="340" width="44" height="120" rx="8" fill="#168BFF" fill-opacity="0.7"/>
+  <rect x="300" y="360" width="44" height="100" rx="8" fill="#18D7E5" fill-opacity="0.75"/>
+  <rect x="370" y="295" width="44" height="165" rx="8" fill="#00C994"/>
+  <rect x="440" y="325" width="44" height="135" rx="8" fill="#18D7E5" fill-opacity="0.8"/>
+  <rect x="510" y="275" width="44" height="185" rx="8" fill="#00C994"/>
+  <rect x="580" y="310" width="44" height="150" rx="8" fill="#8065FF"/>
+  <!-- Export Cards -->
+  <rect x="710" y="210" width="370" height="130" rx="20" fill="#08080A" stroke="#F4C542" stroke-opacity="0.5"/>
+  <text x="740" y="252" fill="#F4C542" font-family="monospace" font-size="13" font-weight="700">PDF INVOICE GENERATOR</text>
+  <text x="740" y="282" fill="#F5F5F7" font-family="sans-serif" font-size="18" font-weight="700">Instant Mobile Receipt Print</text>
+  <text x="740" y="310" fill="#9999A5" font-family="monospace" font-size="11">Laravel API Sync • Multi-User Auth</text>
+  <rect x="710" y="360" width="370" height="130" rx="20" fill="#08080A" stroke="#00C994" stroke-opacity="0.5"/>
+  <text x="740" y="402" fill="#00C994" font-family="monospace" font-size="13" font-weight="700">EXCEL ACCOUNTING ENGINE</text>
+  <text x="740" y="432" fill="#F5F5F7" font-family="sans-serif" font-size="18" font-weight="700">Automated .XLSX Reports</text>
+  <text x="740" y="460" fill="#9999A5" font-family="monospace" font-size="11">Sales • Stock • Order Ledgers</text>
+  <text x="120" y="595" fill="#9999A5" font-family="monospace" font-size="12">ILLUSTRATIVE INTERFACE // FLUTTER + LARAVEL API + PDF + EXCEL</text>
+</svg>

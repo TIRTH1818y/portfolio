@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <rect width="1200" height="720" fill="#08080A"/>
+  <defs>
+    <radialGradient id="vpGlow" cx="55%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#168BFF" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#F4C542" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#08080A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#vpGlow)"/>
+  <g stroke="#ffffff" stroke-opacity="0.05">
+    <path d="M0 120H1200M0 240H1200M0 360H1200M0 480H1200M0 600H1200"/>
+    <path d="M200 0V720M400 0V720M600 0V720M800 0V720M1000 0V720"/>
+  </g>
+  <!-- Top Header -->
+  <rect x="80" y="65" width="1040" height="68" rx="18" fill="#15151A" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="115" y="106" fill="#F5F5F7" font-family="sans-serif" font-size="20" font-weight="800">VEHICLE PARTS MARKETPLACE</text>
+  <rect x="850" y="83" width="240" height="32" rx="16" fill="#168BFF" fill-opacity="0.18" stroke="#168BFF" stroke-opacity="0.5"/>
+  <text x="875" y="104" fill="#18D7E5" font-family="monospace" font-size="12" font-weight="700">MULTI-ROLE ECOSYSTEM</text>
+  <!-- 4 Role Cards -->
+  <g>
+    <rect x="80" y="165" width="240" height="130" rx="20" fill="#15151A" stroke="#8065FF" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="105" y="200" fill="#8065FF" font-family="monospace" font-size="11" font-weight="700">ROLE 01</text>
+    <text x="105" y="228" fill="#F5F5F7" font-family="sans-serif" font-size="20" font-weight="800">OWNER</text>
+    <text x="105" y="254" fill="#9999A5" font-family="monospace" font-size="11">Business Analytics</text>
+    <text x="105" y="272" fill="#9999A5" font-family="monospace" font-size="11">&amp; Catalog Control</text>
+  </g>
+  <g>
+    <rect x="346" y="165" width="240" height="130" rx="20" fill="#15151A" stroke="#168BFF" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="371" y="200" fill="#168BFF" font-family="monospace" font-size="11" font-weight="700">ROLE 02</text>
+    <text x="371" y="228" fill="#F5F5F7" font-family="sans-serif" font-size="20" font-weight="800">GARAGE HEAD</text>
+    <text x="371" y="254" fill="#9999A5" font-family="monospace" font-size="11">Part Procurement</text>
+    <text x="371" y="272" fill="#9999A5" font-family="monospace" font-size="11">&amp; Job Assignment</text>
+  </g>
+  <g>
+    <rect x="613" y="165" width="240" height="130" rx="20" fill="#15151A" stroke="#00C994" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="638" y="200" fill="#00C994" font-family="monospace" font-size="11" font-weight="700">ROLE 03</text>
+    <text x="638" y="228" fill="#F5F5F7" font-family="sans-serif" font-size="20" font-weight="800">RETAILER</text>
+    <text x="638" y="254" fill="#9999A5" font-family="monospace" font-size="11">OEM Inventory</text>
+    <text x="638" y="272" fill="#9999A5" font-family="monospace" font-size="11">&amp; Order Fulfill</text>
+  </g>
+  <g>
+    <rect x="880" y="165" width="240" height="130" rx="20" fill="#15151A" stroke="#F4C542" stroke-opacity="0.55" stroke-width="2"/>
+    <text x="905" y="200" fill="#F4C542" font-family="monospace" font-size="11" font-weight="700">ROLE 04</text>
+    <text x="905" y="228" fill="#F5F5F7" font-family="sans-serif" font-size="20" font-weight="800">DELIVERY</text>
+    <text x="905" y="254" fill="#9999A5" font-family="monospace" font-size="11">Live Dispatch</text>
+    <text x="905" y="272" fill="#9999A5" font-family="monospace" font-size="11">&amp; Route Tracking</text>
+  </g>
+  <!-- Spare Parts Inventory Panel -->
+  <rect x="80" y="330" width="660" height="295" rx="22" fill="#15151A" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="110" y="370" fill="#18D7E5" font-family="monospace" font-size="12" font-weight="700">SPARE PARTS INVENTORY &amp; OEM MATCHING</text>
+  <rect x="110" y="395" width="600" height="58" rx="14" fill="#08080A" stroke="#ffffff" stroke-opacity="0.08"/>
+  <circle cx="145" cy="424" r="16" stroke="#18D7E5" stroke-width="3"/><circle cx="145" cy="424" r="6" fill="#18D7E5"/>
+  <text x="178" y="420" fill="#F5F5F7" font-family="sans-serif" font-size="14" font-weight="700">Ceramic Brake Pad Kit</text>
+  <text x="178" y="438" fill="#9999A5" font-family="monospace" font-size="11">OEM #BP-4092 • IN STOCK</text>
+  <rect x="590" y="410" width="100" height="26" rx="8" fill="#00C994" fill-opacity="0.2"/>
+  <text x="610" y="427" fill="#00C994" font-family="monospace" font-size="11" font-weight="700">DISPATCH</text>
+  <rect x="110" y="468" width="600" height="58" rx="14" fill="#08080A" stroke="#ffffff" stroke-opacity="0.08"/>
+  <circle cx="145" cy="497" r="14" stroke="#F4C542" stroke-width="3" stroke-dasharray="5 3"/>
+  <text x="178" y="493" fill="#F5F5F7" font-family="sans-serif" font-size="14" font-weight="700">Timing Belt &amp; Pulley Assembly</text>
+  <text x="178" y="511" fill="#9999A5" font-family="monospace" font-size="11">OEM #TB-1180 • GARAGE ORDER</text>
+  <rect x="590" y="483" width="100" height="26" rx="8" fill="#168BFF" fill-opacity="0.2"/>
+  <text x="613" y="500" fill="#18D7E5" font-family="monospace" font-size="11" font-weight="700">IN TRANSIT</text>
+  <rect x="110" y="541" width="600" height="58" rx="14" fill="#08080A" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="131" y="556" width="28" height="28" rx="6" stroke="#8065FF" stroke-width="2.5"/>
+  <text x="178" y="566" fill="#F5F5F7" font-family="sans-serif" font-size="14" font-weight="700">Hydraulic Clutch Cylinder</text>
+  <text x="178" y="584" fill="#9999A5" font-family="monospace" font-size="11">OEM #HC-7741 • VERIFIED</text>
+  <!-- Right Order Flow -->
+  <rect x="770" y="330" width="350" height="295" rx="22" fill="#15151A" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="800" y="370" fill="#F4C542" font-family="monospace" font-size="12" font-weight="700">REAL-TIME ORDER PIPELINE</text>
+  <circle cx="820" cy="420" r="8" fill="#00C994"/>
+  <line x1="820" y1="428" x2="820" y2="472" stroke="#00C994" stroke-width="2"/>
+  <text x="844" y="424" fill="#F5F5F7" font-family="monospace" font-size="12">1. Garage Request Logged</text>
+  <circle cx="820" cy="480" r="8" fill="#18D7E5"/>
+  <line x1="820" y1="488" x2="820" y2="532" stroke="#18D7E5" stroke-width="2"/>
+  <text x="844" y="484" fill="#F5F5F7" font-family="monospace" font-size="12">2. Retailer Stock Confirmed</text>
+  <circle cx="820" cy="540" r="8" fill="#8065FF"/>
+  <text x="844" y="544" fill="#F5F5F7" font-family="monospace" font-size="12">3. Delivery Agent Dispatched</text>
+  <text x="80" y="675" fill="#9999A5" font-family="monospace" font-size="12">ILLUSTRATIVE PRODUCT CONCEPT // FLUTTER + REST APIs + NODE.JS + FIREBASE</text>
+</svg>
